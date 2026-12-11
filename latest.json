@@ -1,0 +1,12 @@
+{
+  "version": "0.1.0",
+  "title": "AI Fuel Bar 0.1.0",
+  "description": "First release.",
+  "buttons": [
+    {
+      "label": "Download latest",
+      "url": "https://github.com/daveankur/ai-fuel-bar/releases/latest",
+      "style": "primary"
+    }
+  ]
+}
